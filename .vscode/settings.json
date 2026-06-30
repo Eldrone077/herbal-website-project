@@ -1,0 +1,13 @@
+{
+  "css.lint.unknownAtRules": "ignore",
+  "antigravity.ai.provider": "openai-compatible",
+  "antigravity.openai-compatible.endpoint": "https://api.deepseek.com",
+  "antigravity.openai-compatible.apiKey": "your_actual_deepseek_api_key_here",
+  "antigravity.ai.model": "deepseek-v4-flash",
+  "antigravity.agent.enabled": true,
+  "antigravity.agent.provider": "openai-compatible",
+  "antigravity.agent.openai-compatible.endpoint": "https://api.deepseek.com",
+  "antigravity.agent.openai-compatible.apiKey": "sk-50dae4a2725a4619b297ba6b8c3d8fa6",
+  "antigravity.agent.model": "deepseek-v4-pro",
+  "git.ignoreLimitWarning": true
+}
